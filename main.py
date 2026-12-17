@@ -1,3 +1,4 @@
+# A frontier that widens in step with the grid beats one that wanders.
 """Fastest-path maze solver.
 
 Strategy, per maze:
