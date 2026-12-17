@@ -1,4 +1,5 @@
 # A frontier that widens in step with the grid beats one that wanders.
+# Corridors reward patience; open rooms reward breadth.
 """Fastest-path maze solver.
 
 Strategy, per maze:
